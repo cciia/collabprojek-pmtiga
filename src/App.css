@@ -1,0 +1,300 @@
+.section-heading {
+  text-align: center;
+  margin-top: 50px;
+  margin-bottom: 25px;
+  font-size: 28px;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.header {
+  background: white;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between; 
+  align-items: center; 
+  border-bottom: 2px solid #e5e7eb;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.website-name h1 {
+  font-size: 22px;
+  font-weight: bold;
+  color: #2563eb;
+  margin: 0;
+}
+
+.navigation ul {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.navigation li {
+  margin-left: 20px;
+}
+
+.navigation a {
+  text-decoration: none;
+  color: #374151;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.navigation a:hover {
+  color: #2563eb;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  height: 400px; 
+  background: linear-gradient(135deg, #f0f4ff, #ffffff);
+  color: #1f2937;
+  padding: 20px;
+}
+
+.hero h2 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.hero button {
+  padding: 12px 24px;
+  font-size: 18px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.hero button:hover {
+  background-color: #1d4ed8;
+}
+
+/* Ganti Warna Container */
+.color-changer-container {
+  display: flex;
+  justify-content: center; /* Mengatur item horizontal di tengah */
+  align-items: center; /* Mengatur item vertikal di tengah */
+  height: 100vh;
+  transition: background-color 0.5s ease; /* Transisi untuk perubahan warna */
+}
+
+.color-changer-container button {
+  padding: 15px 30px;
+  font-size: 16px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.color-changer-container button:hover {
+  background-color: #1d4ed8;
+}
+
+.product-list-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 50px;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.card-item {
+  width: 280px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+}
+
+.card-item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+}
+
+.card-image-wrapper {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.card-image-placeholder {
+  width: 100%;
+  height: 150px;
+  background-color: #e2e8f0;
+  border-radius: 8px;
+}
+
+.card-content-wrapper {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.card-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0 0 5px 0;
+}
+
+.card-price {
+  color: #059669;
+  font-weight: 700;
+  font-size: 16px;
+  margin: 0 0 10px 0;
+}
+
+.card-description {
+  font-size: 14px;
+  color: #6b7280;
+  margin: 0 0 15px 0;
+  flex-grow: 1;
+  line-height: 1.5;
+  text-align: justify;
+}
+
+.card-action-wrapper {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: auto;
+}
+
+.btn {
+  flex-grow: 1;
+  background-color: #2563eb;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+  font-weight: 500;
+  text-align: center;
+}
+
+.btn:hover {
+  background-color: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.btn-detail {
+  background-color: #e5e7eb;
+  color: #4b5563;
+}
+
+.btn-detail:hover {
+  background-color: #d1d5db;
+}
+
+.tampilan-gambar-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 20px;
+}
+
+.tampilan-gambar-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px; /* Spasi antara button dan gambar */
+}
+
+.show-image-button {
+  background-color: #2563eb;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 8px rgba(37, 99, 235, 0.2);
+}
+
+.show-image-button:hover {
+  background-color: #1d4ed8;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(37, 99, 235, 0.3);
+}
+
+.fade-in-image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.testimoni {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 16px;
+  margin: 12px auto;
+  background-color: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  max-width: 600px;
+}
+
+.testimoni-nama {
+  color: #000000ff;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.testimoni-stars {
+  color: #f59e0b;
+  margin: 4px 0;
+}
+
+.testimoni-isi {
+  color: #333;
+  font-size: 15px;
+}
+
+
+footer {
+  background: #1e293b;
+  color: #e5e7eb;
+  text-align: center;
+  padding: 2px;
+  margin-top: 5px;
+}
