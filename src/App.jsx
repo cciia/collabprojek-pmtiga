@@ -18,9 +18,9 @@ function App() {
       <div className="container">
         <h2 className="section-heading">Produk Kami</h2>
         <div style={{ display: "flex", flexWrap: "wrap" }}>
-          <CardProduk nama="Kopi Tubruk" harga="Rp25.000" deskripsi="Kopi asli Nusantara dengan cita rasa kuat." />
-          <CardProduk nama="Teh Melati" harga="Rp15.000" deskripsi="Teh wangi segar khas Jawa." />
-          <CardProduk nama="Cokelat Panas" harga="Rp30.000" deskripsi="Cokelat murni, manis dan creamy." />
+          <CardProduk nama="Kopi Tubruk" harga="25.000" deskripsi="Kopi asli Nusantara dengan cita rasa kuat." />
+          <CardProduk nama="Teh Melati" harga="15.000" deskripsi="Teh wangi segar khas Jawa." />
+          <CardProduk nama="Cokelat Panas" harga="30.000" deskripsi="Cokelat murni, manis dan creamy." />
         </div>
 
         <h2 className="section-heading">Testimoni</h2>
